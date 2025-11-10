@@ -1,0 +1,452 @@
+/* Admin Configuration Page Styles */
+
+.admin-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.admin-header h2 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* Metrics Grid */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.metric-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+  transition: all 0.3s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.metric-card.active {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  box-shadow: 0 4px 12px rgba(231, 76, 60, 0.3);
+}
+
+.metric-icon {
+  font-size: 2.5rem;
+}
+
+.metric-content {
+  flex: 1;
+}
+
+.metric-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.metric-label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.metric-note {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  margin-top: 0.25rem;
+}
+
+/* Jobs Grid */
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 1.5rem;
+}
+
+.job-card {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border-left: 4px solid #667eea;
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.job-header h3 {
+  margin: 0;
+  color: #333;
+}
+
+.job-status {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.job-status.running {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.job-status.idle {
+  background-color: #f8f9fa;
+  color: #6c757d;
+}
+
+.job-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.job-stat {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem;
+  background-color: #fff;
+  border-radius: 6px;
+}
+
+.job-stat-label {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.job-stat-value {
+  font-weight: 600;
+  color: #333;
+}
+
+.job-info {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Rules Table */
+.rules-table-container {
+  overflow-x: auto;
+}
+
+.rules-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.rules-table thead {
+  background-color: #667eea;
+  color: white;
+}
+
+.rules-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+}
+
+.rules-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.rules-table tr:hover {
+  background-color: #f8f9fa;
+}
+
+.rules-table tr.active-rule {
+  background-color: #fff5f5;
+  border-left: 4px solid #e74c3c;
+}
+
+.rule-type {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.active-badge {
+  font-size: 0.7rem;
+  padding: 0.25rem 0.5rem;
+  background-color: #fee;
+  color: #e74c3c;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.status-indicator {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-indicator.active {
+  background-color: #fee;
+  color: #e74c3c;
+}
+
+.status-indicator.inactive {
+  background-color: #f8f9fa;
+  color: #6c757d;
+}
+
+.threshold-info,
+.window-info,
+.autoclose-info {
+  line-height: 1.6;
+}
+
+.threshold-info strong,
+.window-info strong,
+.autoclose-info strong {
+  color: #667eea;
+  font-size: 1.1rem;
+}
+
+.not-configured {
+  color: #999;
+  font-style: italic;
+}
+
+.stats-mini {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+.stat-mini {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.85rem;
+}
+
+.stat-mini-label {
+  color: #666;
+  font-size: 0.75rem;
+}
+
+.stat-mini-value {
+  font-weight: 600;
+  color: #333;
+}
+
+.stat-mini-value.escalated {
+  color: #e74c3c;
+  font-weight: 700;
+}
+
+/* Rule Details Grid */
+.rule-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+.rule-detail-card {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border-left: 4px solid #667eea;
+  transition: all 0.3s ease;
+}
+
+.rule-detail-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.rule-detail-card.active {
+  background-color: #fff5f5;
+  border-left-color: #e74c3c;
+}
+
+.rule-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.rule-detail-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.active-indicator {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  background-color: #fee;
+  color: #e74c3c;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.rule-detail-section {
+  margin-bottom: 1.5rem;
+}
+
+.rule-detail-section:last-child {
+  margin-bottom: 0;
+}
+
+.rule-detail-section h4 {
+  font-size: 0.85rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.75rem;
+}
+
+.config-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.config-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem;
+  background-color: #fff;
+  border-radius: 6px;
+}
+
+.config-label {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.config-value {
+  font-weight: 600;
+  color: #333;
+}
+
+.performance-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+.performance-item {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.performance-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #667eea;
+  margin-bottom: 0.25rem;
+}
+
+.performance-value.escalated {
+  color: #e74c3c;
+}
+
+.performance-label {
+  font-size: 0.75rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.logic-explanation {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.6;
+  border-left: 3px solid #667eea;
+}
+
+/* System Information */
+.info-card {
+  background-color: #e3f2fd;
+  border-left: 4px solid #2196f3;
+}
+
+.info-card h2 {
+  color: #1976d2;
+}
+
+.system-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.info-item {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.info-item strong {
+  color: #333;
+  margin-right: 0.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .jobs-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .rule-details-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .rules-table {
+    font-size: 0.8rem;
+  }
+  
+  .rules-table th,
+  .rules-table td {
+    padding: 0.5rem;
+  }
+}

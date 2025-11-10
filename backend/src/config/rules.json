@@ -1,0 +1,21 @@
+{
+  "overspeed": {
+    "escalate_if_count": 3,
+    "window_mins": 60,
+    "auto_close_after_mins": 1440
+  },
+  "feedback_negative": {
+    "escalate_if_count": 2,
+    "window_mins": 2,
+    "auto_close_after_mins": 2880
+  },
+  "compliance": {
+    "auto_close_if": "document_valid",
+    "auto_close_after_mins": 10080
+  },
+  "safety": {
+    "escalate_if_count": 2,
+    "window_mins": 120,
+    "auto_close_after_mins": 720
+  }
+}
